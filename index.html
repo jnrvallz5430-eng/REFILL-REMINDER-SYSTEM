@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pharmacy Reminder System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>💊 Pharmacy Refill Reminder System</h2>
+
+<div>
+  <input type="text" id="name" placeholder="Customer Name">
+  <input type="text" id="phone" placeholder="Phone (e.g. 26377xxxxxxx)">
+  <input type="text" id="drug" placeholder="Drug Name">
+  <input type="number" id="days" placeholder="Days Supply">
+  <button id="mainBtn" onclick="addCustomer()">Add</button>
+</div>
+
+<div id="notice" style="margin: 10px 0; font-weight: bold;"></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Phone</th>
+      <th>Drug</th>
+      <th>Refill Date</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
